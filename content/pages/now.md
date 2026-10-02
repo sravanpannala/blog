@@ -1,8 +1,18 @@
 +++
 title = "Now"
 date = "2022-07-03"
+updated = "2026-10-02"
 path = "now"
 +++
+
+## October 2026
+- Launched [sradjoker.cc](https://sradjoker.cc), my research site, CV, and résumé.
+- Presenting a vacancy-assisted cation-mixing model for high-nickel cells at the [PyBaMM Battery Modelling Conference](https://eeg.engin.umich.edu/pybamm_conf/) in Ann Arbor on 15 October.
+- Finished the NSF I-Corps Great Lakes program as Entrepreneurial Lead (July to August).
+- Rebuilt [endeavouros.com](https://endeavouros.com) and the [Discovery wiki](https://discovery.endeavouros.com) as static sites (September).
+- Bringing up EndeavourOS ARM on a Snapdragon X Elite laptop and a Radxa Rock 5B.
+- Wrote [wattop](https://github.com/sravanpannala/wattop), a btop-style terminal power monitor for ARM laptops.
+- Updated the [bSPARQ](https://shiny.sradjoker.cc/bSPARQ/) athletic similarity scores for the 2026 draft class with Jared Dubin (May).
 
 ## August 2022
 - Created a custom Arch repo for hosting self built packages use mainly for testing purposes.

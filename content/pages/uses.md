@@ -1,17 +1,17 @@
 +++
 title = "Uses"
 date = "2022-07-03"
+updated = "2026-10-02"
 path = "uses"
 +++
 
 ## Hardware
-- HP Spectre x360 (2017) running Windows 10
-- Raspberry Pi 4 Model B Rev 1.5 running EndeavourOS ARM (MATE)
+- AMD Ryzen AI Max+ 395 (Strix Halo) desktop with 128 GB unified memory, running EndeavourOS (KDE Plasma)
+- Lenovo Yoga Slim 7x (Snapdragon X Elite)
+- Raspberry Pi 4 Model B running EndeavourOS ARM (MATE)
 - Odroid N2+ running EndeavourOS ARM (KDE Plasma)
 - Pinebook Pro running EndeavourOS ARM (Cinnamon)
-- Lenovo Ideapad Z470 running EndeavourOS (Budgie)
 - OnePlus 5 running LineageOS
-- Onyx Boox Poke 3 Ebook Reader running Android 10.0
 
 ## Software
 

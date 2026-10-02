@@ -57,6 +57,7 @@ menu = [
     # {url = "categories/Linux", name = "Linux", slash = true, blank = false, size="s110"},
     {url = "tags", name = "Tags", slash = true, blank = false, size="s110"},
     {url = "apps", name = "Apps", slash = true, blank = false, size="s110"},
+    {url = "https://sradjoker.cc", name = "Research & CV", slash = false, blank = false, size="s110"},
 ]
 menu_footer = [
     {url = "about", name = "About", slash = true, blank = false},

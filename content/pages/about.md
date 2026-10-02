@@ -1,19 +1,16 @@
 +++
 title = "About"
 date = "2023-11-26"
+updated = "2026-10-02"
 path = "about"
 +++
 
-This is the tech blog of [sradjoker](https://twitter.com/sradjoker) (Sravan Pannala).
+This is the blog of Sravan Pannala: [@sradjoker](https://x.com/sradjoker) on X (formerly @SravanNBA) and [@sradjoker.cc](https://bsky.app/profile/sradjoker.cc) on Bluesky.
 
-Also has NBA analytics related stuff of [SravanNBA](https://twitter.com/SravanNBA)
+By day I'm a Research Fellow at the University of Michigan Battery Control Lab, working on lithium-ion battery degradation modeling, expansion sensing, and state estimation. My research, CV, and résumé are at [sradjoker.cc](https://sradjoker.cc).
 
-I work on Lithium-Ion battery research during the day.
+Outside the lab:
 
-In my free time I like exploring linux/tech related stuff.
-
-I'm a huge NBA fan, so I also like exploring NBA using stats and data visualization.
-
-I also like playing with micro-controllers and SBCs like Raspberry Pi. 
-
-I develop the [EndeavourOS](https://arm.endeavouros.com) ARM edition, for the Raspberry Pi and Odroid N2+.
+- **NBA analytics.** I explore the NBA with stats and data visualization, and build and host [ten public apps](/apps/). My analyses have been cited by The Ringer, Tom Haberstroh's The Finder, and Sports Illustrated.
+- **Linux and open source.** I'm part of the [EndeavourOS](https://endeavouros.com) core team: I rebuilt the distribution's website and Discovery wiki, co-develop its ARM edition, and help run the community forum.
+- **Tinkering.** Single-board computers like the Raspberry Pi, ARM laptops, and self-hosting the servers my apps run on.
