@@ -95,6 +95,7 @@ Fun apps
 ## Trade Machines
 - [Fanspo](https://fanspo.com/nba/trade-machine)
 - [Spotrac](https://www.spotrac.com/nba/trade-machine/)
+- [Armchair GM](https://armchairgm.io/trade)
 
 ## Misc
 Other apps
