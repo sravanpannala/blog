@@ -35,6 +35,7 @@ Stats and Visualization related websites which offer much more than apps
 - [Fanspo: Trade Machine and more](https://fanspo.com/) by [Fanspo](https://twitter.com/fanspo)
 - [3StepsBasket: Advanced basketball statistics](https://3stepsbasket.com/nba/standings) by [3StepsBasket](https://twitter.com/3StepsBasket)
 - [No Trade Clause: CBA and more](https://notradeclause.com/) by [No Trade Clause](https://twitter.com/NoTrade_Clause)
+- [Gyeonggipan: 2025–26 NBA three-point attempt share and eFG% (static analysis)](https://gyeonggipan.com/resources/nba-2025-26-three-point-shot-mix/) — Descriptive analysis of 348 qualifying players, with summary CSV, source references, Python reproduction code, and an English summary (main text in Korean).
 
 ## Analysis/Data
 Data, stats and analysis related apps
